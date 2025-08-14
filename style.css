@@ -1,0 +1,160 @@
+body{
+    background-color: beige;
+}
+header{
+    background-color: brown;
+    display: flex;
+    justify-content:space-between;
+    align-items:center;
+}
+nav{
+    background-color: aquamarine;
+    position: sticky;
+    top:0;
+    z-index:2;
+    display: flex;
+    justify-content: center;
+}
+#intro{
+    background-color: rgb(246, 125, 190);
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    text-align: center;
+}
+.main-section-content h2{
+    background-color: rgb(212, 230, 164);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding:5px;
+    font-size: 24px;
+    text-align:center;
+    margin-bottom: 50px;
+}
+#bestsellers,
+footer{
+    background-color: aqua;
+}
+header,
+nav,
+#intro,
+#main-section,
+#bestsellers,
+footer{
+    border-radius:10px;
+}
+header,
+nav,
+#main-section{
+    border-radius: 10px;
+}
+h1{
+    color: azure;
+    font-size: 50px;
+    font-family: 'Times New Roman', Times, serif;
+    margin: 30px;
+}
+header h1{
+    color: azure;
+}
+h2,
+p{
+    color: black;
+}
+table,
+th,
+td{
+    border: 1px solid black;
+}
+tr:last-child{
+    color: blue;
+}
+span{
+    color: rgb(66, 109, 63);
+}
+footer p:first-child span{
+    color: rgb(145, 121, 86);
+}
+.teacher-info{
+    border-radius:5px;
+    margin:100px;
+    width:400px;
+    box-shadow:6px 0px 21px -3px black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+button{
+    background-color: aquamarine;
+    color: blue;
+    font-size: 20px;
+    font-weight: bold;
+    padding:5px;
+    border-radius: 5px;
+    border:none;
+    position: fixed;
+    right:50px;
+    bottom:40px
+}
+ul{
+    list-style-type: none;
+}
+li a{
+    text-decoration: none;
+    color:rgb(3, 3, 3);
+    font-size: 20px;
+    font-weight: 600px;
+}
+li a:hover{
+    color: blueviolet;
+}
+p{
+    font-size: 100px;
+}
+h3{
+    font-size: 20px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-decoration: underline;
+}
+nav li{
+    margin: 100px;
+    padding: 5px;
+    border:1px solid;
+    border-radius: 5px;
+}
+nav ul{
+    display: flex;
+    justify-content: space-between;
+}
+header{
+    grid-area: header;
+}
+nav{
+    grid-area: nav;
+}
+#intro{
+ grid-area: intro;
+}
+#Main-section{
+    grid-area: Main-section;
+}
+.main-section-content{
+    background-color: blueviolet;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    padding:5px;
+    font-size: 24px;
+    text-align: center;
+    margin-bottom: 50px;
+}
+#teacher{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.teacher-info div:last-child{
+    margin-left: 50px;
+    
+
+
+}
+
+
+
+
